@@ -1,0 +1,1 @@
+# JAVAMINE LAUNCHER ProGuard rules
